@@ -39,6 +39,13 @@ Changes the records now call for, found while kickstarting the records on
 - "Type" is what an item is organized as; "category" for the =ORG_GTD= value is retired:
   - =org-gtd-prop-category= and =org-gtd-prop-previous-category= (=org-gtd-core.el:158-168=), =org-gtd-get-task-category= (=org-gtd-accessors.el:100-105=)
   - "GTD category for ..." docstrings (=org-gtd-core.el:97-128=)
+- "Item" is the user-facing word for what a project is made of; "task" stays only in internal names (=org-gtd-task-management.el=, =ORG_GTD_FIRST_TASKS=, the =project-task= hook filter):
+  - user-facing text such as "No task at point", "No task selected", "Task title required", "Task does not belong to any projects" (see the failure-text section)
+  - whether interactive command names (=org-gtd-task-add-blockers=, =org-gtd-project-add-root-task=, ...) count as user-facing is undecided
+- "Blocker" and "dependent" are the two words for an item's place in a project's order; "predecessor", "successor", "depends-on" and "dependency" are retired from user-facing text:
+  - graph menus and commands (=org-gtd-graph-transient.el=, about 140 uses of successor/predecessor), =org-gtd-project-add-successor= (=org-gtd-projects.el:238=), the graph view's "add dependency" (=org-gtd-graph-view.el:352-355=)
+- "First item" is the user-facing word for an item with no blocker; "root" and "first task" are retired from user-facing text:
+  - =org-gtd-project-add-root-task= (=org-gtd-projects.el:274=)
 
 * Behaviour the code shows that looks wrong
 

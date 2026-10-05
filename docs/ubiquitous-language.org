@@ -14,17 +14,26 @@ What a word means, grouped by bounded context.
 
 - Area of focus :: one of the areas of life or work the practitioner keeps up,
   to which projects and items belong.
+- Blocker :: an item that must be done before another item in the same project
+  can be started.
 - Check in :: to look at how a delegated action is going, on its check-in
   date.
 - Delegated :: the type of action someone else is doing for the practitioner,
   with a date on which the practitioner checks in on it.
 - Delegated to :: the person the practitioner delegated an action to.
+- Dependent :: an item that cannot be started until its blockers are done.
+- First item :: an item in a project with no blocker, where work on the
+  project can start.
 - Incubate :: to set an item or project aside for later, either as tickler or
   as someday/maybe.
+- Item :: something the practitioner has decided is worth tracking in their GTD
+  system.
 - Next action :: the next physical, visible thing to do to move something
   forward, whether alone or as part of a project.
 - Process :: to clarify and then organize a target, either a whole inbox (one
   item at a time) or a single item.
+- Project :: an outcome that takes more than one action to reach, made of
+  items.
 - Reference :: material the practitioner keeps because it may be useful later,
   and that asks nothing of them.
 - Reflect :: to look over one's GTD practice to keep it current and trusted.
