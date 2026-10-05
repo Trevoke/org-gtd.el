@@ -12,6 +12,8 @@ What a word means, grouped by bounded context.
 
 * GTD practice
 
+- Area of focus :: one of the areas of life or work the practitioner keeps up,
+  to which projects and items belong.
 - Check in :: to look at how a delegated action is going, on its check-in
   date.
 - Delegated :: the type of action someone else is doing for the practitioner,
@@ -32,6 +34,9 @@ What a word means, grouped by bounded context.
   the practitioner looks over when they reflect.
 - Tickler :: an incubated item or project with a date, on which it comes back
   to the practitioner.
+- Type :: what an item is organized as: single action, delegated, calendar
+  item, tickler, someday/maybe, habit, project, reference, quick action or
+  trash. The set is fixed.
 - Waiting for :: a view of every upcoming delegated action.
 
 * View language

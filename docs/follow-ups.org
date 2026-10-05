@@ -36,6 +36,9 @@ Changes the records now call for, found while kickstarting the records on
   - the WAIT-to-delegated conversion prompts "Check-in date: " but not with the delegated type's own prompt "When to check in?" (=org-gtd-next-action.el:92-93= against =org-gtd-types.el:52=)
 - "Waiting for" is the view of every upcoming delegated action:
   - =org-gtd-reflect-upcoming-delegated= and its view spec (=org-gtd-reflect.el:280-285=) show this view under another name
+- "Type" is what an item is organized as; "category" for the =ORG_GTD= value is retired:
+  - =org-gtd-prop-category= and =org-gtd-prop-previous-category= (=org-gtd-core.el:158-168=), =org-gtd-get-task-category= (=org-gtd-accessors.el:100-105=)
+  - "GTD category for ..." docstrings (=org-gtd-core.el:97-128=)
 
 * Behaviour the code shows that looks wrong
 
