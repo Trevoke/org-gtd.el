@@ -1,5 +1,14 @@
 #+TITLE: Vision
 
+* Purpose
+
+org-gtd serves the GTD practitioner who works in Emacs. It is turnkey on day
+one, and grows with its practitioner: as they come to know GTD, Emacs and
+org-mode better, they can configure it to fit their own life workflows. Some
+practitioners will still leave to build their own system, because they want to
+use org-mode in a way org-gtd does not. That is the Emacs way, and org-gtd does
+not aim to prevent it.
+
 * Domain
 
 org-gtd's domain is personal GTD practice in Emacs and org-mode. It has two
