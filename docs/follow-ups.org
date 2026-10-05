@@ -29,6 +29,11 @@ Changes the records now call for, found while kickstarting the records on
   - someday review: mode lighter "GTD-Review" (=org-gtd-someday-review.el:158=), the file and mode names, and its "WIP review buffer"
   - "weekly review" in the manual (=doc/using-org-gtd.org:404=) and the six-step list ending in "Review" (=doc/using-org-gtd.org:17-24=)
   - test names "missed review" (=test/acceptance/review-flow-test.el:66-90=)
+- "Check in" is the one name for a delegated action's date; "follow up" is retired:
+  - clarify help "you follow up" and "follow-up date" (=org-gtd-clarify.el:116-117=)
+  - =org-gtd-reflect.el:124=, =:284=
+  - manual: =doc/using-org-gtd.org:464=, =:605=, =:616=, =:620=, =:628=
+  - the WAIT-to-delegated conversion prompts "Check-in date: " but not with the delegated type's own prompt "When to check in?" (=org-gtd-next-action.el:92-93= against =org-gtd-types.el:52=)
 
 * Behaviour the code shows that looks wrong
 

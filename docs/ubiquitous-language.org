@@ -12,6 +12,10 @@ What a word means, grouped by bounded context.
 
 * GTD practice
 
+- Check in :: to look at how a delegated action is going, on its check-in
+  date.
+- Delegated :: the type of action someone else is doing for the practitioner,
+  with a date on which the practitioner checks in on it.
 - Incubate :: to set an item or project aside for later, either as tickler or
   as someday/maybe.
 - Next action :: the next physical, visible thing to do to move something
