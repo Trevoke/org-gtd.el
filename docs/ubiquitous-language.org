@@ -16,6 +16,7 @@ What a word means, grouped by bounded context.
   date.
 - Delegated :: the type of action someone else is doing for the practitioner,
   with a date on which the practitioner checks in on it.
+- Delegated to :: the person the practitioner delegated an action to.
 - Incubate :: to set an item or project aside for later, either as tickler or
   as someday/maybe.
 - Next action :: the next physical, visible thing to do to move something
@@ -31,5 +32,6 @@ What a word means, grouped by bounded context.
   the practitioner looks over when they reflect.
 - Tickler :: an incubated item or project with a date, on which it comes back
   to the practitioner.
+- Waiting for :: a view of every upcoming delegated action.
 
 * View language

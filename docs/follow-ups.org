@@ -34,6 +34,8 @@ Changes the records now call for, found while kickstarting the records on
   - =org-gtd-reflect.el:124=, =:284=
   - manual: =doc/using-org-gtd.org:464=, =:605=, =:616=, =:620=, =:628=
   - the WAIT-to-delegated conversion prompts "Check-in date: " but not with the delegated type's own prompt "When to check in?" (=org-gtd-next-action.el:92-93= against =org-gtd-types.el:52=)
+- "Waiting for" is the view of every upcoming delegated action:
+  - =org-gtd-reflect-upcoming-delegated= and its view spec (=org-gtd-reflect.el:280-285=) show this view under another name
 
 * Behaviour the code shows that looks wrong
 
