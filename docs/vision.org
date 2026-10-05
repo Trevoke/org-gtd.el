@@ -1,0 +1,6 @@
+#+TITLE: Vision
+
+* Domain
+
+org-gtd's domain is personal GTD practice in Emacs and org-mode. It has two
+bounded contexts: GTD practice, and the view language.

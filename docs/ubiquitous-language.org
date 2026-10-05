@@ -1,0 +1,18 @@
+#+TITLE: Ubiquitous language
+
+What a word means, grouped by bounded context.
+
+* Bounded contexts
+
+- GTD practice :: what a practitioner does to get things done by David
+  Allen's method (capture, clarify, organize, reflect, engage), and the items,
+  projects and lists it produces.
+- View language :: how a practitioner describes a view of their GTD practice:
+  its blocks and what each block shows.
+
+* GTD practice
+
+- Incubate :: to set an item or project aside for later, either as tickler or
+  as someday/maybe.
+
+* View language
