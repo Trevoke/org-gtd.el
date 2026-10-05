@@ -73,6 +73,14 @@ yx state "task name" blocked --format json
 - ❌ Do NOT use external issue trackers
 - ❌ Do NOT duplicate tracking systems
 
+## Branching
+
+- `master` - Release branch. Pushing it deploys to MELPA. External PRs usually land here.
+- `develop` - Day-to-day branch for v4 work. Branch features/fixes from here, merge back into `develop`, then into `master` to release.
+- `org-gtd-5` - Next major version. Periodically merge `master` into it so v4 fixes carry forward.
+
+Keep `develop` in sync with `master` (fast-forward after PRs merge on `master`) before starting new work.
+
 ## Landing the Plane (Session Completion)
 
 **When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.
