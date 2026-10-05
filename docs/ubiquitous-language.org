@@ -14,5 +14,9 @@ What a word means, grouped by bounded context.
 
 - Incubate :: to set an item or project aside for later, either as tickler or
   as someday/maybe.
+- Someday/maybe :: an incubated item or project with no date, kept on a list
+  the practitioner looks over when they reflect.
+- Tickler :: an incubated item or project with a date, on which it comes back
+  to the practitioner.
 
 * View language
