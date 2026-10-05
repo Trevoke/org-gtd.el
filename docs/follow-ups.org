@@ -1,0 +1,55 @@
+#+TITLE: Follow-ups from the records kickstart
+
+Changes the records now call for, found while kickstarting the records on
+=develop=. Each is for the user to direct; none has been made.
+
+* Terms swept by agreed records
+
+- "Incubate" means tickler or someday/maybe. These name the tickler alone:
+  - =org-gtd-project-incubate= (=org-gtd-projects.el:1173=), called from =org-gtd-tickler.el:93=
+  - =org-gtd-project-incubate-from-context= and its message "Project incubated" (=org-gtd-projects.el:343-352=)
+  - graph menu "I" "Incubate project" (=org-gtd-graph-transient.el:110=, =:885-889=)
+  - 222 hits across 35 files in all need a verdict; v3 upgrade code and obsolete aliases likely stand.
+- "Process" means clarify then organize a target. These only organize:
+  - =org-gtd-process-heading= (=org-gtd-organize-core.el:246=)
+  - =org-gtd-process-project= (=org-gtd-organize-core.el:276=)
+  - the prompt "Which project to process as %s?" (=org-gtd-organize-core.el:334=)
+- "Reference" is the word; "knowledge" is retired:
+  - command =org-gtd-knowledge= and constant =org-gtd-knowledge= (=org-gtd-knowledge.el=, =org-gtd-core.el:118=)
+  - organize menu label "Knowledge to be stored" (=org-gtd-organize.el:87=); the =k= key need not change with the word
+  - =knowledge= in =org-gtd-organize-action-types= (=org-gtd-organize.el:49-52=) never matches the =reference= type, so the area-of-focus hook (=org-gtd-areas-of-focus.el:114=) prompts on reference items
+  - docs: =doc/diataxis/explanation/about-gtd.org:91-93= and others
+
+* Behaviour the code shows that looks wrong
+
+Read from the code, not run.
+
+- =org-gtd-setup-keywords-wizard= saves a mapping with no =done=, which the validator rejects (=org-gtd-core.el:350-375= against =:298-299=).
+- The README's keyword mapping snippets omit =done= (=README.org:69-72=, =:119-123=).
+- Items after the first in an additional inbox are likely skipped (=org-gtd-process.el:70-101=); the acceptance test puts one item in each file.
+- =org-gtd-refile-to-any-target= defaults to =t= and is deprecated, so a new user gets a deprecation warning on first organize and per-type =:prompt-to-refile= is never read (=org-gtd-refile.el:39=, =:156-163=).
+- =:before-clarify= and =:after-clarify= hooks are declared and documented but never run (=org-gtd-hooks.el:40-48=; =org-gtd-organize-core.el:267-274=).
+- =:transient-key= on every type is never read; the organize menu is written by hand.
+- =org-gtd-error= is both an error condition and a =catch= tag, and they do not connect (=org-gtd-core.el:571-574=; =org-gtd-organize-core.el:123=; =org-gtd-projects.el:606-611=).
+- The archive location is defined twice; the =defvar= in =org-gtd-core.el:201-209= wins over the =defcustom= in =org-gtd-archive.el:45=.
+- Archiving expands agenda directories one level deep, though its docstring says recursively (=org-gtd-archive.el:136-146=).
+- =define-error= messages containing =%s= are shown with a literal =%s= (=org-gtd-organize.el:127-130=, =org-gtd-reflect.el:214-217=).
+
+* Text that contradicts the code
+
+- Organize help says Trash "Deletes the item"; trash cancels and archives (=org-gtd-clarify.el:134-135=).
+- The clarify header names an =org-gtd-organize= key that =org-gtd-clarify-mode-map= does not bind (=org-gtd-clarify.el:219= against =:179-184=).
+- The command center's "@ By context" calls an obsolete alias (=org-gtd-engage.el:107-111=).
+- =org-gtd--agenda-functions= says it wraps agenda commands with context; the wrapper passes through (=org-gtd-mode.el:43-46=, =:160-167=).
+- File headers say project tasks are sequential; projects are a DAG (=org-gtd.el:35-36=, =org-gtd-configure.el=).
+- Project docstrings say one NEXT task; every ready task is set NEXT (=org-gtd-projects.el:451=, =:583=).
+- =org-gtd-user-types= docstring omits =someday= and most fields (=org-gtd-types.el:157-168=).
+- =CHANGELOG.org= Unreleased still names =:supports= and =:project-fn=.
+- =doc/diataxis/explanation/about-gtd.org= says tickler items re-enter the inbox, that org-gtd does not model the horizons, and names a command =org-gtd-review=; none holds on =develop=.
+- =AGENTS.md= architecture section names removed files (review, oops, single-action, incubate), stale dependency versions, autoload tests that were deleted, and GTD files the code never uses.
+- =.github/CONTRIBUTING.org= still says buttercup and =eldev test=.
+
+* Failure text
+
+- One situation, several wordings: "No task at point" is a =message= in some places and a =user-error= in others; "No task selected" / "No node selected" / "No node selected. Click on a node first"; "Unknown GTD type" / "Unknown org-gtd type"; "Could not find task with ID" / "Cannot find task with ID".
+- No test asserts the full text of any refusal.
