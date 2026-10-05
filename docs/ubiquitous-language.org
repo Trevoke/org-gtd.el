@@ -20,6 +20,7 @@ What a word means, grouped by bounded context.
   item at a time) or a single item.
 - Reference :: material the practitioner keeps because it may be useful later,
   and that asks nothing of them.
+- Single action :: a next action that belongs to no project.
 - Someday/maybe :: an incubated item or project with no date, kept on a list
   the practitioner looks over when they reflect.
 - Tickler :: an incubated item or project with a date, on which it comes back

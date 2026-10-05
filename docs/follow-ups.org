@@ -19,6 +19,11 @@ Changes the records now call for, found while kickstarting the records on
   - organize menu label "Knowledge to be stored" (=org-gtd-organize.el:87=); the =k= key need not change with the word
   - =knowledge= in =org-gtd-organize-action-types= (=org-gtd-organize.el:49-52=) never matches the =reference= type, so the area-of-focus hook (=org-gtd-areas-of-focus.el:114=) prompts on reference items
   - docs: =doc/diataxis/explanation/about-gtd.org:91-93= and others
+- "Single action" is a next action that belongs to no project; "next action" is Allen's sense, alone or in a project. This partly reverses =fe7c1d8=:
+  - the type =next-action= in the registry (=org-gtd-types.el:32-38=) names a single action
+  - the command =org-gtd-next-action= and its menu label "Next action" (=org-gtd-organize.el:78=)
+  - the obsolete =single-action= aliases and the normalization in =org-gtd-organize-type-member-p= (=org-gtd-organize.el:116-123=) would point the other way
+  - project tasks are also configured as =next-action= (=org-gtd-projects.el:731=, =:1319=), so the stored ORG_GTD "Actions" covers both single actions and project tasks
 
 * Behaviour the code shows that looks wrong
 
