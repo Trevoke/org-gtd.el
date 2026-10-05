@@ -1,0 +1,114 @@
+#+TITLE: Allen on stuff, items and capture — Reference
+#+STARTUP: overview
+
+Not a project document. This records what David Allen actually wrote about
+stuff, items, the in-tray and capture, so that when the ubiquitous language
+borrows these words we can check the borrowing.
+
+*What it establishes.* In Allen's usage an item is the unit that sits in the
+in-tray, before and during clarifying; stuff is the state of an item whose
+meaning is not yet determined. The two words apply to the same things and are
+not a before/after pair. The boundary where stuff becomes something else is
+clarify, not capture. Capturing gathers whatever is "potentially meaningful".
+
+The source is the 2015 revised edition of /Getting Things Done/ ("Copyright ©
+2001, 2015 by David Allen"), quoted from a PDF with no printed page numbers, so
+quotations cite chapter and section. The 2015 edition already uses the stage
+names of /Making It All Work/ (capture, clarify, organize, reflect, engage). No
+text of /Making It All Work/ or of the 2001 edition was available.
+
+* Stuff is what has not yet been clarified
+Appendix, "Glossary of Getting Things Done Terms":
+
+#+begin_quote
+stuff—Anything that has appeared in one's physical or psychological
+environment about which some decision or action is required but which is
+yet undetermined or unorganized
+#+end_quote
+
+#+begin_quote
+backlog—The inventory of still-unprocessed stuff that has accumulated in
+one's mind and physical environment
+#+end_quote
+
+Chapter 1, "The Transformation of 'Stuff'":
+
+#+begin_quote
+Here's how I define "stuff": anything you have allowed into your
+psychological or physical world that doesn't belong where it is, but for
+which you haven't yet determined what, exactly, it means to you, with the
+desired outcome and the next action step. [...] As long as it's still stuff,
+it's not controllable.
+
+We need to transform all the "stuff" we've attracted and accumulated into a
+clear inventory of meaningful actions, projects, and usable information.
+#+end_quote
+
+* Item is the unit in the in-tray, before and during clarifying
+"Item" has no glossary entry of its own; Allen uses it as the plain count noun.
+
+Appendix, glossary:
+
+#+begin_quote
+in-tray—A holding bin, either physical or digital, for incoming items still to
+be processed
+#+end_quote
+
+#+begin_quote
+process—To decide what, exactly, a captured or collected item means, the
+nature of any of its derivatives, and what you intend to do with the results.
+See also clarify.
+#+end_quote
+
+Chapter 6, "Processing Guidelines":
+
+#+begin_quote
+Process the top item first.
+
+Process one item at a time.
+#+end_quote
+
+Chapter 2, "Is It Actionable?" — both words for the same things:
+
+#+begin_quote
+Actionable This is the yes group of items, stuff about which something needs
+to be done.
+#+end_quote
+
+* Capture gathers what may be meaningful; clarify determines what it means
+Appendix, glossary:
+
+#+begin_quote
+capture—To gather (and at times generate) items and ideas identified as
+potentially meaningful, about which one has any attention or interest in
+possibly deciding or doing something. See also collect.
+#+end_quote
+
+#+begin_quote
+collect—To group together items and ideas about which some assessment,
+decision, or action is required.
+#+end_quote
+
+#+begin_quote
+clarify—To determine exactly the meaning of something that has emerged or
+landed in one's environment from the capture phase (e.g., "Is there
+something I now need to do about this, and if so, what? Or is it reference? Or
+is it trash? Or is it on hold for later review?"). See also process.
+#+end_quote
+
+#+begin_quote
+organize—To physically, visually, or digitally sort items of similar meaning
+into discrete categories and locations (e.g., a list of phone calls to make, a
+shelf for books to read, a list of projects to complete)
+#+end_quote
+
+* Not found
+- The phrase "stuff comes in, things come out" does not occur in the 2015
+  text, and no source attributing it to Allen was found.
+- The 2015 edition says "in-tray" and "in"; "inbox" and "in-basket" do not
+  occur in it.
+
+* Sources
+- David Allen, /Getting Things Done: The Art of Stress-Free Productivity/,
+  revised edition (Penguin, 2015). Chapters 1, 2 and 6, and the appendix
+  "Glossary of Getting Things Done Terms".

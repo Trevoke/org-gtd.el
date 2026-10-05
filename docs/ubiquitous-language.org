@@ -18,6 +18,8 @@ What a word means, grouped by bounded context.
   can be started.
 - Calendar item :: an item that has to happen on a given day or at a given
   time.
+- Capture :: to put into an inbox anything that has the practitioner's
+  attention and may mean something to them.
 - Check in :: to look at how a delegated action is going, on its check-in
   date.
 - Clarify :: to decide what an item is, and what, if anything, it asks of the
@@ -32,6 +34,8 @@ What a word means, grouped by bounded context.
 - Habit :: an action the practitioner repeats on a schedule.
 - Incubate :: to set an item or project aside for later, either as tickler or
   as someday/maybe.
+- Inbox :: where stuff waits from capture until it is processed. There is one
+  main inbox and, optionally, more.
 - Item :: something the practitioner has decided is worth tracking in their GTD
   system.
 - Next action :: the next physical, visible thing to do to move something
@@ -51,6 +55,7 @@ What a word means, grouped by bounded context.
 - Single action :: a next action that belongs to no project.
 - Someday/maybe :: an incubated item or project with no date, kept on a list
   the practitioner looks over when they reflect.
+- Stuff :: an item that has not yet been clarified.
 - Tickler :: an incubated item or project with a date, on which it comes back
   to the practitioner.
 - Type :: what an item is organized as: single action, delegated, calendar
