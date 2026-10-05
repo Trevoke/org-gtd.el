@@ -6,7 +6,7 @@
 #   run-tests.sh unit               # category (unit/integration/acceptance)
 set -euo pipefail
 
-PROJECT_DIR="$(cd "$(dirname "$0")/../../.." && pwd)"
+PROJECT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$PROJECT_DIR"
 
 # Build the eldev command
