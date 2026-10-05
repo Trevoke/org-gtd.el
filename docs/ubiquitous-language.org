@@ -23,6 +23,7 @@ What a word means, grouped by bounded context.
   time.
 - Capture :: to put into an inbox anything that has the practitioner's
   attention and may mean something to them.
+- Canceled :: the state of an item the practitioner has decided not to do.
 - Check in :: to look at how a delegated action is going, on its check-in
   date.
 - Clarify :: to decide what an item is, and what, if anything, it asks of the
@@ -31,6 +32,7 @@ What a word means, grouped by bounded context.
   with a date on which the practitioner checks in on it.
 - Delegated to :: the person the practitioner delegated an action to.
 - Dependent :: an item that cannot be started until its blockers are done.
+- Done :: the state of an item the practitioner has finished.
 - Engage :: to choose next actions and do them.
 - Engage view :: the view the practitioner works from when they engage.
 - First item :: an item in a project with no blocker, where work on the
