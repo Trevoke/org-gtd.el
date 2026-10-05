@@ -12,6 +12,9 @@ What a word means, grouped by bounded context.
 
 * GTD practice
 
+- Archive :: to move the items the practitioner no longer needs to engage with
+  out of their GTD system into an archive, where they are kept but no longer
+  shown.
 - Area of focus :: one of the areas of life or work the practitioner keeps up,
   to which projects and items belong.
 - Blocker :: an item that must be done before another item in the same project
@@ -29,6 +32,7 @@ What a word means, grouped by bounded context.
 - Delegated to :: the person the practitioner delegated an action to.
 - Dependent :: an item that cannot be started until its blockers are done.
 - Engage :: to choose next actions and do them.
+- Engage view :: the view the practitioner works from when they engage.
 - First item :: an item in a project with no blocker, where work on the
   project can start.
 - Habit :: an action the practitioner repeats on a schedule.
@@ -58,6 +62,7 @@ What a word means, grouped by bounded context.
 - Stuff :: an item that has not yet been clarified.
 - Tickler :: an incubated item or project with a date, on which it comes back
   to the practitioner.
+- Trash :: the type of an item the practitioner decides is not worth keeping.
 - Type :: what an item is organized as: single action, delegated, calendar
   item, tickler, someday/maybe, habit, project, reference, quick action or
   trash. The set is fixed.

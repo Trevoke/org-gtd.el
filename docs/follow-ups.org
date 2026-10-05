@@ -48,6 +48,9 @@ Changes the records now call for, found while kickstarting the records on
   - =org-gtd-project-add-root-task= (=org-gtd-projects.el:274=)
 - "Calendar item" is the word; "appointment", "event" and "reminder" are retired (=org-gtd-reflect.el:56-62=, =:92=, =:233=, =:268=; view names "Missed calendar events", "Missed appointments").
 - "Habit" is stored as "Habit"; the constant =org-gtd-habit= holds "Habits" and the v2→v3 upgrade still writes it (=org-gtd-core.el:106=; =org-gtd-upgrades.el:146=).
+- "Archive" takes the items the practitioner no longer needs to engage with; "completed" no longer names them:
+  - =org-gtd-archive-completed-items= (=org-gtd-archive.el:83=), the command center label "Archive completed" (=org-gtd-command-center.el:58-59=), the group docstring "completed / canceled items" (=org-gtd-archive.el:41=)
+- "Engage view" is the word; the command center calls it "Daily view" (=org-gtd-command-center.el:45=).
 
 * Behaviour the code shows that looks wrong
 
