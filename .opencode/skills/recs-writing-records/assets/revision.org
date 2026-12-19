@@ -1,0 +1,24 @@
+#+REVISES: <the proposal's identifier>
+#+TITLE: <the proposal's new title>
+
+* <identifier> <the record's title>
+:PROPERTIES:
+:KIND: <the category's prefix>
+:END:
+<the record's text, whole>
+
+* ?<handle> <the title of a record the revision adds>
+:PROPERTIES:
+:KIND: <the category's prefix>
+:END:
+<the record's text>
+
+* Retire <identifier> <its title, as the records store holds it>
+<the reason>
+
+* Move <identifier> <its title, as the records store holds it>
+:PROPERTIES:
+:<CITES, USES, CALLS, IMPORTS or BELONGS_TO>: <the edge as it stands> to <identifier or handle> <§sections>
+:END:
+
+* Remove <identifier> <its title>

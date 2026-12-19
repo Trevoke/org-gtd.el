@@ -1,0 +1,17 @@
+* ?<handle> <the type's name, split into words>
+:PROPERTIES:
+:KIND: DD
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each record it cites>
+:USES: <each term its docstrings say>
+:IMPORTS: <each data description the type is built from>
+:END:
+[[<identifier> §<section>]], [[<term's identifier>][<the words the docstrings say for it>]], [[<imported data description>]]
+#+begin_src lean
+/-- A <thing> is <what it is>. -/
+structure <TypeName> where
+  /-- <What the field is.> -/
+  <field> : <FieldType>
+  /-- <The invariant.> -/
+  v1 : <the proposition that holds>
+#+end_src

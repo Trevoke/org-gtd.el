@@ -1,0 +1,39 @@
+---
+name: recs-writing-plans
+description: Use when the records of a change and the places in the reification citing a withdrawn record are found, or when a task of the change is carried out and the next task, user story or epic is to be planned, or a fault found after the merge is to be fixed by a task of its own — for systems that keep records as their source of truth.
+---
+
+# Writing Plans
+
+## Overview
+
+Plan the reification of the change in the system's reification modalities: the plan for the whole change, which holds its epics in order; then the next epic's user stories, the next user story's tasks, and the next task's plan, one at a time; and have another agent write each epic's and each user story's reification checks. Write the plans, the inferences kept for the report and any fact added to the knowledge base, and nothing else: change nothing else in the reification, and no record. The work ends once the next task's plan is written, and goes on to carrying it out.
+
+**Announce at start:** "I'm using the recs-writing-plans skill to plan the change."
+
+## The process
+
+Keep the plans of the change, and the inferences kept for the report on it, in the system's repository under docs/trf/[version]/, where version is the version of the records the reification is brought up to: the plan for the whole change in epics.md; the user stories of its nth epic in epic-n.md; the tasks of that epic's mth user story in epic-n-story-m.md; the plan for that user story's kth task in epic-n-story-m-task-k.md, each counted from 1; the reification checks of the nth epic in epic-n-checks.md, and of its mth user story in epic-n-story-m-checks.md; and the inferences in inferences.md. Where the version the reification is brought up to moves while the work goes on, go on in the new version's folder, with an epics.md for what remains of the change and an inferences.md of its own, and leave each earlier folder as it is.
+
+1. **Work out what reifying each record of the change means,** from the records of the change and the places named, and not from every record, starting from the state the reification is in, such as a plan of the change carried out in part, which you find by reading the folders under docs/trf/, from the folder of the version the reification last followed to the latest: a task whose plan says `carried-out: false` is not yet carried out, and an epic or a user story whose file says `reviewed: false` is still owed its reification review. Open each record of the change with `recs-db show ID`, and read only as much of the reification as working it out needs. Only standing records count: a proposed record decides nothing.
+   Where working it out takes a run to establish a fact about the system's subject or its tools that no heading of the knowledge base establishes, add the fact to the knowledge base, with where it came from and, where it can be run, the code that shows it and its output; then go on working out the change.
+2. **Write the plan for the whole change** in epics.md: its epics, in order, which reify the change and bring each place found up to date, each with the records it reifies. Put work no end user sees before the work the end user sees that rests on it; where neither rests on the other, either may come first.
+3. **Once the epics are planned, have one fresh subagent write each epic's reification checks** in epic-n-checks.md. Tell it that it writes reification checks; each epic's records, by record name; and the path of its checks file. Once it returns, record the checks files in the system's version control, and take up what it reports apart as a decision no one record holds.
+4. **Take up the next epic, and only now break it into user stories** in epic-n.md, opening with the front matter `---`, `reviewed: false`, `---`, each on a line of its own; then, in order, against the reification as the epic before it left it, each with the records it reifies. Each user story gives one stakeholder something of value: the end user, or the record keeper where no end user sees the work. Put work no end user sees before the work the end user sees that rests on it.
+5. **Once the epic's user stories are planned, have one fresh subagent write each user story's reification checks** in epic-n-story-m-checks.md. Tell it that it writes reification checks; each user story's records, by record name; and the path of its checks file. Once it returns, record the checks files in the system's version control, and take up what it reports apart as a decision no one record holds.
+6. **Take up the next user story, and only now break it into tasks** in epic-n-story-m.md, opening with the same front matter; then, in order, each small enough for one implementer to carry out from a plan of its own.
+7. **Write the plan for the next task** in epic-n-story-m-task-k.md, opening with the front matter `---`, `carried-out: false`, `---`, each on a line of its own; then only its steps, each citing the standing records it reifies, as AGENTS.md says to cite a record; no list of terms and their meanings, and no list of files not to change. A plan, once written, keeps every word and citation it was written with, even when the reification is later brought in line with a change.
+   A task that fixes a fault found after the merge is the next task of the user story whose work holds the fault's cause, its plan in epic-n-story-m-task-k.md with k one more than that user story's last; replace the revision with false again in the front matter of that user story's epic-n-story-m.md and its epic's epic-n.md, so their reification reviews are made again.
+8. **The work then goes on to carrying out the task's plan.** Work on one epic, one user story of it and one task of that at a time, in the order planned, taking up the next only once the one before is carried out: once the task is carried out, false in its plan's front matter is replaced with the revision of the system's version control it was carried out at, leaving the rest of the plan as written, and false in a user story's or an epic's front matter is replaced in the same way once its reification review finds nothing, with the revision it found nothing at; the work comes back to step 7 for the user story's next task, to step 6 for the epic's next user story, and to step 4 for the next epic.
+
+## A decision no one record holds
+
+Where working out the change, planning the epics, breaking an epic into user stories, breaking a user story into tasks or writing a task's plan turns up a decision no one record holds:
+
+1. **Infer it from the records that, put together, settle it,** keep the inference with those records for the report that tells the record keeper the change is reified, adding it to inferences.md after those kept before, and go on with the step that turned it up.
+2. **Only where neither one record nor records put together settle it,** ask the record keeper whether a record is missing, or a record is missing a section, an extension or a detail, framed as AGENTS.md says, and wait: act on nothing the question leaves to them before they answer. Where the answer needs a record change, say so.
+3. **The record keeper changes the standing records with the answer.** The work then goes back to finding each place in the reification that cites a withdrawn record or says a term the change superseded, the change now holding that record change, keeping the steps already carried out.
+
+## Speak in the ubiquitous language
+
+Speak in the system's terms, in what you say to the record keeper and in the plans you write: one concept, one term, never a synonym. Where the records have no word for something, or its word is spelled like another term of its bounded context, build candidate words from terms the ubiquitous language already defines, none spelled like a term of its bounded context, whatever its case; ask the record keeper which word names it, and wait. No candidate enters any file before they agree to it.

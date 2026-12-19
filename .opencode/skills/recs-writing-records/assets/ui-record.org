@@ -1,0 +1,22 @@
+* ?<handle> <a name for the reply or the screen, by the situation it is given in>
+:PROPERTIES:
+:KIND: UI
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each record it cites>
+:USES: <each term its text uses>
+:END:
+<Who gives the reply, and when; what it holds in every condition.> Say '<the words, each [slot] named by what fills it>'.
+
+1. Where <a condition>, say '<the words>'.
+
+The reply's exit status and stream are as [[<I/O record>]] gives.
+
+Each <thing> in it is written as [[<style guide record>]] gives.
+
+Example:
+
+    <the reply, as it is read>
+
+Example, where <the condition of 1>:
+
+    <the reply, as it is read>

@@ -1,0 +1,4 @@
+[submodule "vendor/the-recs-files"]
+	path = vendor/the-recs-files
+	url = https://github.com/Trevoke/the-recs-files.git
+	branch = congruence

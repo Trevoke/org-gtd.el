@@ -1,0 +1,45 @@
+* ?<handle> <the primary actor's goal>
+:PROPERTIES:
+:KIND: UC
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each record it cites, with its sections and "from" the key of the section that cites it>
+:USES: <each term its text uses>
+:CALLS: <each use case a step calls>
+:END:
+** Primary actor
+<the primary actor>
+
+** Scope
+<the system under discussion>
+
+** Level
+<Summary, User goal or Subfunction>
+
+** Precondition
+<what holds before it starts>
+
+** Trigger
+<the event that starts it>
+
+** Minimal guarantee
+<what holds whatever the outcome>
+
+** Success guarantee
+<what holds when it succeeds>
+
+** Stakeholders and interests
+- i1. <stakeholder> – <what they want>
+
+** Main success scenario
+1. <a step>
+2. <a step that calls a use case: [[<identifier or handle>][<the words the step says for it>]]>
+
+** Extensions
+2a. <the condition>:
+    2a1. <a step>; <continue at, back to, or the use case succeeds or fails>
+
+** Technology and data variations
+var 1. <a variation>
+
+** Business rules
+- <step keys>: [[<identifier or handle of the business rule>]]

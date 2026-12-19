@@ -1,0 +1,13 @@
+* ?<handle> <a sentence that states the decision>
+:PROPERTIES:
+:KIND: ADR
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each record it cites>
+:USES: <each term its text uses>
+:END:
+** Context
+<the forces at play, and the options>
+** Decision
+We will <the decision>.
+** Consequences
+<what happens as a result of the decision>

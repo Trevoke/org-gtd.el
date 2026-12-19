@@ -1,0 +1,29 @@
+* ?<handle> <a name for what it gives the form of>
+:PROPERTIES:
+:KIND: IO
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each record it cites>
+:USES: <each term its text uses>
+:END:
+<The decision, in one sentence.>
+
+Format: <the notation and its standard>, for <what the form is for>.
+
+    <the grammar or schema>
+
+Each <rule, member, section, field or exit status>:
+- <key>: <what it is>. <Its default, or: It has no default.>
+
+The writer <what the grammar cannot say>.
+
+Example:
+
+    <the text it shows>
+
+<What the example shows.>
+
+Example, refused:
+
+    <a text out of the form>
+
+<Where the text is out of the form.>

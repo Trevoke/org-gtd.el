@@ -1,0 +1,16 @@
+* ?<handle> <a name for what the rule governs>
+:PROPERTIES:
+:KIND: SG
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each style guide record it varies or is built from>
+:USES: <each term its text uses>
+:END:
+In <where the rule applies>, <the rule, in the imperative>.
+
+Recommended:
+
+    <a sample that follows the rule>
+
+Not recommended:
+
+    <a sample that does not>, <what makes it wrong>

@@ -1,0 +1,6 @@
+* ?<handle> <the context's name>
+:PROPERTIES:
+:KIND: BC
+:SUPERSEDES: <each record it supersedes>
+:END:
+<Whom the context serves, and what it gives them, in one sentence.>

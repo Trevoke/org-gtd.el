@@ -1,0 +1,18 @@
+* ?<handle> <a sentence that states the rule>
+:PROPERTIES:
+:KIND: BR
+:SUPERSEDES: <each record it supersedes>
+:CITES: <each record it cites>
+:USES: <each term its text uses>
+:END:
+Rule: <the rule, in one sentence>.
+
+1. The one where <the case>
+Given <what holds>
+When <what happens>
+Then <what follows, holding or breaking the rule>
+
+2. The one where <a case on the other side of the rule>
+Given <what holds>
+When <what happens>
+Then <what follows>

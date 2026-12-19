@@ -1,0 +1,10 @@
+* ?<handle> <the term>
+:PROPERTIES:
+:KIND: UL
+:SUPERSEDES: <each record it supersedes>
+:BELONGS_TO: <its bounded context>
+:USES: <each term its definition uses>
+:END:
+<What the thing is in general, then what sets it apart, in words that read in place of the term.>
+
+As a verb, <verb>: <a verb phrase that reads in place of the verb.>
